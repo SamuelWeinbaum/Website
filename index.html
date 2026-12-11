@@ -207,10 +207,12 @@
         <p>
             I had read Feynman's book, Surely You're Joking Mr. Feynman, and there he talks about how, he was on his Honeymoon with his second
             wife. There he found a book on the Mayans. It was the Dresden Codex, one of the last three books left from the anciant Mayans that weren't destroyed by the conquistadors. Being a physicist, he became interested in trying to decipher this book, even though it had already been
-            translated many years before. <a href="javascript:void(0)" class="more-button" onclick="showMore(this)">
+            translated many years before.  <a href="#" class="more-button" onclick="toggleMore(event, this); return false;">
                 Press for more
             </a>
         </p>
+       
+
         
         <div class="hidden-content">
                 <p>
@@ -276,21 +278,21 @@
               display: block;
             }
           
-            .more-button {
-              padding: 8px 16px;
-              cursor: pointer;
-              background: #eeeeee;
-              border: 1px solid #ccc;
-              border-radius: 5px;
-              font-size: 14px;
-            }
           </style>
 
 <script>
-    function showMore(button) {
-        const content = document.querySelector(".hidden-content");
-        content.style.display = "block";
-        button.remove();
+    function toggleMore(event, button) {
+        event.preventDefault();
+    
+        const content = button.closest("p").nextElementSibling;
+    
+        content.classList.toggle("show");
+    
+        if (content.classList.contains("show")) {
+            button.textContent = "Show less";
+        } else {
+            button.textContent = "Press for more";
+        }
     }
     </script>
 

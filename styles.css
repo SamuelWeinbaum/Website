@@ -13,7 +13,68 @@ body {
     line-height: 1.5;
     margin: 0;
 }
+css
 
+.more-button,
+.more-button:hover,
+.more-button:focus,
+.more-button:active,
+.more-button:visited {
+    color: blue !important;
+    text-decoration: underline;
+    cursor: pointer;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0;
+    outline: none !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    font: inherit;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.more-button:hover {
+    opacity: 0.65;
+    transform: none;
+    font-size: inherit;
+}
+
+.more-button,
+.more-button:hover,
+.more-button:focus,
+.more-button:active {
+    transform: none !important;
+    scale: 1 !important;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    letter-spacing: normal !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.more-button:hover {
+    opacity: 0.65 !important;
+}
+a.more-button,
+a.more-button:hover,
+a.more-button:focus,
+a.more-button:active,
+a.more-button:visited {
+    background: none !important;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    filter: none !important;
+    text-shadow: none !important;
+    transform: none !important;
+    scale: none !important;
+}
+a.more-button:hover {
+    color: hsl(215, 39%, 60%) !important;
+    opacity: 1 !important;
+}
 
 /* Header */
 
